@@ -1,4 +1,3 @@
-Welcome to the sp-connor-hennessey wiki!
 Personal Finance Tool with Python: 
 * Central dashboard to view all recent information 
   * Tabs for past history, raw data view, input data archive (for excel files) 
