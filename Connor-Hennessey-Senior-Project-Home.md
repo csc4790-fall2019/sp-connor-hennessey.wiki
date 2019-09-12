@@ -9,7 +9,7 @@ Details:
   * Back End: Python 
       * Including: Financial APIs like Pandas 
   * Front End: HTML & CSS 
-  * Web Framework: Flask (or Django) 
+  * Web Framework: Flask 
   * Database: MySQL 
 
 Features: 
