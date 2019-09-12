@@ -25,3 +25,5 @@ Features:
 * Recommend personal spending amount goal and have user set it based on recommendation or custom
   * If personal spending is above goal, program suggests ways to manage spending 
   * If personal spending is below goal, their excess cash is then invested in safe markets 
+
+**jdob**: :white_check_mark: 9/12/19
