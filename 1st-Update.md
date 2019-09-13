@@ -1,0 +1,1 @@
+Downloaded Python, Flask, Pip, and other minor SDKs to start the project. 
