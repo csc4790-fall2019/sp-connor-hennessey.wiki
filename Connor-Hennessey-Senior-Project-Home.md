@@ -1,4 +1,4 @@
-[Title of Project Pending] 
+Dough - A Personal Finance Tool
 
 Concept: An easy to use personal finance tool that tracks personal spending, analyzes trends, and incentivizes users to limit unnecessary spending. 
 
