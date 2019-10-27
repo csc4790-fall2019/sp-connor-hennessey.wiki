@@ -1,0 +1,4 @@
+-updated site structure/css 
+-implemented user authorization 
+-linked project to database 
+-login, register, logout forms 
