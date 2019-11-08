@@ -1,0 +1,3 @@
+-Refined feature to input files 
+-Error checking
+-Fixed bugs
