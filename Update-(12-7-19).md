@@ -1,0 +1,5 @@
+ -Fixed page/CSS bugs 
+ -Fixed/updated dashboard page 
+ -Progress on encrypting database 
+ -Progress on suggestion generation/implementation
+ -Updated goal features to display on some graphs 
